@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readmeow/hero.svg" width="100%" alt="Besper0: 3D Designer. 3D Works &amp; Tools">
+  <img src="./assets/readmeow/hero.svg" width="100%" alt="Besper0: 3D Artist. 3D Works &amp; Tools">
 </p>
 
 <img src="./assets/readmeow/title-stats.svg" width="100%" alt="GitHub stats">
