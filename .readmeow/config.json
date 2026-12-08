@@ -1,0 +1,48 @@
+{
+  "model": {
+    "login": "Besper0",
+    "name": "Besper0",
+    "role": "3D Designer",
+    "tagline": "3D Works & Tools",
+    "location": "Turkiye",
+    "focus": [
+      "Blender",
+      "FiveM",
+      "GTA V Modding"
+    ],
+    "now": "LOD Generation Tool for GTA V",
+    "learning": "",
+    "askMe": "",
+    "funFact": "",
+    "skills": [],
+    "links": {
+      "website": "https://guns.lol/besper",
+      "x": "",
+      "linkedin": "",
+      "email": ""
+    },
+    "footer": "Open for Work 💻👷‍♀️"
+  },
+  "settings": {
+    "theme": "midnight",
+    "anim": true,
+    "order": [
+      "hero",
+      "links",
+      "about",
+      "stats",
+      "languages",
+      "projects",
+      "footer",
+      "toolkit"
+    ],
+    "off": {
+      "links": true,
+      "toolkit": true,
+      "footer": false
+    },
+    "picked": [
+      "gtav-lod-generator"
+    ]
+  }
+}
