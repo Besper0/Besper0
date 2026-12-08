@@ -2,10 +2,6 @@
   <img src="./assets/readmeow/hero.svg" width="100%" alt="Besper0: 3D Designer. 3D Works &amp; Tools">
 </p>
 
-<img src="./assets/readmeow/title-about.svg" width="100%" alt="About me">
-
-<img src="./assets/readmeow/about.svg" width="100%" alt="About Besper0. LOD Generation Tool for GTA V ">
-
 <img src="./assets/readmeow/title-stats.svg" width="100%" alt="GitHub stats">
 
 <img src="./assets/readmeow/stats.svg" width="100%" alt="GitHub stats: 1 public repositories, 0 stars, 0 followers">
