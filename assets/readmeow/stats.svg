@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="t d">
+<title id="t">GitHub stats</title><desc id="d">Public repos: 1, Stars earned: 0, Followers: 0, On GitHub: 8 years</desc>
+<style>
+  .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .fade{opacity:0;animation:fade .7s ease forwards} @keyframes fade{to{opacity:1}}
+  .rise{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards} @keyframes rise{to{opacity:1;transform:none}}
+  .float{animation:float 7s ease-in-out infinite} @keyframes float{50%{transform:translateY(-10px)}}
+  .blink{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .grow{transform-origin:left center;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.7,.2,1) forwards} @keyframes grow{to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a33"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+  <radialGradient id="g1" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#8b9cff" stop-opacity="0.28"/><stop offset="1" stop-color="#8b9cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx=".1" cy=".95" r=".6"><stop offset="0" stop-color="#7fe0e8" stop-opacity="0.2"/><stop offset="1" stop-color="#7fe0e8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ink" x1="0" x2="1"><stop offset="0" stop-color="#8b9cff"/><stop offset=".55" stop-color="#7fe0e8"/><stop offset="1" stop-color="#f0a8d0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="208" rx="22" fill="url(#bg)" stroke="#283158" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="208" rx="22" fill="url(#g1)"/><rect x="1" y="1" width="1198" height="208" rx="22" fill="url(#g2)"/>
+<g class="rise" style="animation-delay:0.00s"><rect x="30" y="30" width="270" height="150" rx="18" fill="#e8ecff" fill-opacity=".04" stroke="#283158"/>
+<rect x="54" y="54" width="34" height="5" rx="2.5" fill="#8b9cff"/>
+<text x="54" y="122" class="s" font-size="48" font-weight="800" fill="#e8ecff">1</text>
+<text x="54" y="156" class="s" font-size="19" fill="#8f9bc4">Public repos</text></g><g class="rise" style="animation-delay:0.12s"><rect x="320" y="30" width="270" height="150" rx="18" fill="#e8ecff" fill-opacity=".04" stroke="#283158"/>
+<rect x="344" y="54" width="34" height="5" rx="2.5" fill="#7fe0e8"/>
+<text x="344" y="122" class="s" font-size="48" font-weight="800" fill="#e8ecff">0</text>
+<text x="344" y="156" class="s" font-size="19" fill="#8f9bc4">Stars earned</text></g><g class="rise" style="animation-delay:0.24s"><rect x="610" y="30" width="270" height="150" rx="18" fill="#e8ecff" fill-opacity=".04" stroke="#283158"/>
+<rect x="634" y="54" width="34" height="5" rx="2.5" fill="#f0a8d0"/>
+<text x="634" y="122" class="s" font-size="48" font-weight="800" fill="#e8ecff">0</text>
+<text x="634" y="156" class="s" font-size="19" fill="#8f9bc4">Followers</text></g><g class="rise" style="animation-delay:0.36s"><rect x="900" y="30" width="270" height="150" rx="18" fill="#e8ecff" fill-opacity=".04" stroke="#283158"/>
+<rect x="924" y="54" width="34" height="5" rx="2.5" fill="#8b9cff"/>
+<text x="924" y="122" class="s" font-size="48" font-weight="800" fill="#e8ecff">8 years</text>
+<text x="924" y="156" class="s" font-size="19" fill="#8f9bc4">On GitHub</text></g><text x="1164" y="200" text-anchor="end" class="m" font-size="13" fill="#8f9bc4" opacity=".7">updated 2026-12-08</text>
+</svg>
