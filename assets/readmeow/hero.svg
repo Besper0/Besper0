@@ -21,7 +21,7 @@
 <text x="70" y="78" class="m fade" font-size="18" letter-spacing="4" fill="#8f9bc4">@BESPER0  ·  TURKIYE</text>
 <text x="66" y="160" class="s rise" font-size="76" font-weight="800" letter-spacing="-1.5" fill="url(#ink)" style="animation-delay:0.12s">Besper0</text>
 <g class="fade" style="animation-delay:0.36s"><text x="70" y="208" class="m" font-size="30" fill="#e8ecff">&gt; 3D Artist</text>
-<rect x="308" y="184" width="14" height="30" fill="#8b9cff" class="blink"/></g>
+<rect x="272" y="184" width="14" height="30" fill="#8b9cff" class="blink"/></g>
 <text x="70" y="250" class="s fade" font-size="24" fill="#8f9bc4" style="animation-delay:0.48s">3D Works &amp; Tools</text>
 <g class="rise" style="animation-delay:0.72s"><rect x="70" y="320" width="98" height="36" rx="18" fill="#8b9cff" fill-opacity=".12" stroke="#8b9cff" stroke-opacity=".55"/><text x="119" y="341" text-anchor="middle" class="s" font-size="18" font-weight="600" fill="#8b9cff">Blender</text></g><g class="rise" style="animation-delay:0.84s"><rect x="180.04000000000002" y="320" width="79" height="36" rx="18" fill="#7fe0e8" fill-opacity=".12" stroke="#7fe0e8" stroke-opacity=".55"/><text x="219" y="341" text-anchor="middle" class="s" font-size="18" font-weight="600" fill="#7fe0e8">FiveM</text></g><g class="rise" style="animation-delay:0.96s"><rect x="270.64" y="320" width="156" height="36" rx="18" fill="#f0a8d0" fill-opacity=".12" stroke="#f0a8d0" stroke-opacity=".55"/><text x="349" y="341" text-anchor="middle" class="s" font-size="18" font-weight="600" fill="#f0a8d0">GTA V Modding</text></g>
 </svg>
